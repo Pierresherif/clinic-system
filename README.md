@@ -10,15 +10,9 @@ A responsive, bilingual clinic appointment-booking prototype built with HTML, CS
 - English and Arabic interfaces with right-to-left layout support.
 - Responsive design with light and dark themes.
 
-## Run locally
+## Preview
 
-Open `careplus-demo.html` in a browser, or serve the project locally:
-
-```bash
-python3 -m http.server 8000
-```
-
-Visit [http://localhost:8000/careplus-demo.html](http://localhost:8000/careplus-demo.html).
+Download [`careplus-demo.html`](careplus-demo.html) from this repository and open it in a browser. No build step or dependencies are required.
 
 ## Project notes
 
